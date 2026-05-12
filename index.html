@@ -1,0 +1,18 @@
+export default function Home() {
+  return (
+    <div className="p-6">
+      <h1 className="text-2xl font-bold mb-4">Machines</h1>
+
+      <div className="grid grid-cols-2 gap-4">
+        <div className="border p-4 rounded-xl shadow">
+          <img src="/singer.jpg" className="mb-2" />
+          <h2 className="font-semibold">singer</h2>
+          <p>$120</p>
+          <button className="mt-2 bg-black text-white px-4 py-2 rounded">
+            Add to cart
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
